@@ -2,8 +2,13 @@ Welcome to the DL_ICP4 wiki!
 
 Team 2
 
+Video:
+
+https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=d52a0c25-18fd-4d1b-bf80-aba3008441a3&edit=true
+
 Akhil Teja Kanugolu- Class Id:11
-Geetanjali Makineni- Class Id-13
+
+Geetanjali Makineni- Class Id:13
 
 Task 1.
 ![](https://github.com/akhilkanugolu/DL_ICP4/blob/master/2020-04-20%20(1).png)
